@@ -1,50 +1,59 @@
-# Welcome to your Expo app 👋
+# WellFit Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Description
+WellFit is a fitness tracking mobile app built with React Native and Expo. It allows users to:
+- Sign up and log in securely with Firebase Authentication
+- Track daily steps, water intake, and calories
+- See motivational daily tips
+- Browse a list of static workouts
+- Log out safely
 
-## Get started
+---
+## Installation
 
-1. Install dependencies
-
-   ```bash
+1. Clone the repository or extract the zip file.
+2. Install dependencies:
    npm install
-   ```
-
-2. Start the app
-
-   ```bash
+3. Start the app:
    npx expo start
-   ```
+4. Open on:
+   - Android emulator
+   - iOS simulator
+   - Expo Go (mobile device)
+## Firebase Setup
 
-In the output, you'll find options to open the app in a
+1. Create a Firebase project.
+2. Enable Email/Password authentication.
+3. Update src/firebase/firebaseConfig.js with your Firebase keys:
+const firebaseConfig = {
+   apiKey: "AIzaSyA3RU_hRlFb0tmucB8YVrf5mybC5msN63o",
+  authDomain: "wellfitnew.firebaseapp.com",
+  projectId: "wellfitnew",
+  storageBucket: "wellfitnew.appspot.com",
+  messagingSenderId: "452854866722",
+  appId: "1:452854866722:web:6fc9455733058b4dde7b7b"
+};
+## Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Signup/Login authentication
+- Home screen with:
+  - Steps tracker with goal & progress
+  - Water and Calories stats
+  - Daily motivational tip
+  - Static workout list
+  - Logout button
+## Running the App
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+1. Install dependencies: npm install
+2. Start Expo: npx expo start
+3. Test:
+   - Signup flow
+   - Login flow
+   - Home screen functionality
+   - Logout
+## Notes
 
-## Get a fresh project
+- UI matches Figma designs
+- Firebase authentication is fully implemented
+- Steps, Daily Tip, and Workouts are functional and interactive
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

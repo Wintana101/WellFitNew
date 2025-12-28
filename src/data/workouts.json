@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Morning Stretch", "duration": "10 mins" },
+  { "id": 2, "name": "Cardio Blast", "duration": "20 mins" },
+  { "id": 3, "name": "Strength Training", "duration": "30 mins" }
+]
